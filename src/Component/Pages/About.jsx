@@ -1,6 +1,6 @@
 import React from 'react'
 import './About.css'
-import person from './person-front-computer-working-html_23-2150040428.avif'
+import person from '../Pages/person-front-computer-working-html_23-2150040428.avif'
 
 const About = () => {
   return (
